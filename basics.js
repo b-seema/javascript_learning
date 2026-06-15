@@ -1,5 +1,6 @@
-console.log("Hello");
- let name ="seema";
- name ="latestname";
- console.log(name);
-console.log("this is my first js code");
+account_id = "3232323";
+console.log(account_id);
+const account_no = "3232323";
+let account_name = "John Doe";
+var account_balance = 1000;
+console.table([account_id, account_no, account_name, account_balance]);
